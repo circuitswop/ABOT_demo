@@ -1,0 +1,17 @@
+{
+  "name": "ABOT",
+  "version": "0.2.0",
+  "description": "High-level robotics library for the ABOT ESP32 platform",
+  "keywords": "robot,esp32,oled,audio,motor,sensors",
+  "authors": [
+    {
+      "name": "ABOT"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/ABOT.git"
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
